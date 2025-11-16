@@ -1,0 +1,36 @@
+### Crear Gasto
+POST http://localhost:8081/api/expenses
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMTAwNSwiZXhwIjoxNzYzNDA3NDA1fQ.ZnkmcHmp3Tt4fzdyF-xvXYNSNeJodKVcmeCpqs0TJz06vJh-yCehpPbnkgHa5T1Aai7FodCJaIYAFedlFdLW7A
+
+{
+  "amount": 15000.00,
+  "expenseDate": "2025-11-16",
+  "categoryId": 2,
+  "description": "Compra de aceite y filtro para mi moto"
+}
+
+### Obtener Todos los Gastos
+GET http://localhost:8081/api/expenses
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+### Obtener Gasto por ID
+GET http://localhost:8081/api/expenses/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+### Actualizar Gasto
+PUT http://localhost:8081/api/expenses/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+{
+  "amount": 175.00,
+  "expenseDate": "2024-01-20",
+  "categoryId": 1,
+  "description": "Compra de supermercado actualizada"
+}
+
+### Eliminar Gasto
+DELETE http://localhost:8081/api/expenses/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+

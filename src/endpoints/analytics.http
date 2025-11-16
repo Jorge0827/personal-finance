@@ -1,0 +1,8 @@
+### Obtener Resumen Financiero (Mes Actual)
+GET http://localhost:8081/api/analytics/summary
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+### Obtener Resumen Financiero (Rango de Fechas Personalizado)
+GET http://localhost:8081/api/analytics/summary?startDate=2024-01-01&endDate=2024-01-31
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+

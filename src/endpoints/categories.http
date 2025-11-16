@@ -1,0 +1,32 @@
+### Crear Categoría
+POST http://localhost:8081/api/categories
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMTQ2MCwiZXhwIjoxNzYzNDA3ODYwfQ.xsT-_0U1KWmjr58bZhS7_vNP27tyw1L-d_mKuQ4WA2XWcS9pus3GxHZVWrWB_M3XDiJGXVALpilp7DnSWK0rGw
+
+{
+  "name": "Moto",
+  "description": "Gastos en motocicleta"
+}
+
+### Obtener Todas las Categorías
+GET http://localhost:8081/api/categories
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEsInN1YiI6ImpvaG5kb2UiLCJpYXQiOjE3NjMzMTMzMjQsImV4cCI6MTc2MzM5OTcyNH0.LzKnCPYkF80RF5RXCjiMN60fIrUfgN81lKxhKRHNKpNDLapZcfUt2FF1q5IsQByPZIxMGmHLjWgDlqRM3NUtTA
+
+### Obtener Categoría por ID
+GET http://localhost:8081/api/categories/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+### Actualizar Categoría
+PUT http://localhost:8081/api/categories/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+{
+  "name": "Comida y Supermercado",
+  "description": "Descripción actualizada"
+}
+
+### Eliminar Categoría
+DELETE http://localhost:8081/api/categories/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+

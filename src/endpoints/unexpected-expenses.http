@@ -1,0 +1,34 @@
+### Crear Gasto Imprevisto
+POST http://localhost:8081/api/unexpected-expenses
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+{
+  "amount": 300.00,
+  "expenseDate": "2024-01-25",
+  "description": "Reparación del auto"
+}
+
+### Obtener Todos los Gastos Imprevistos
+GET http://localhost:8081/api/unexpected-expenses
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+### Obtener Gasto Imprevisto por ID
+GET http://localhost:8081/api/unexpected-expenses/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+### Actualizar Gasto Imprevisto
+PUT http://localhost:8081/api/unexpected-expenses/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+
+{
+  "amount": 350.00,
+  "expenseDate": "2024-01-25",
+  "description": "Reparación del auto actualizada"
+}
+
+### Eliminar Gasto Imprevisto
+DELETE http://localhost:8081/api/unexpected-expenses/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjIsInN1YiI6Im1hcmlhX2dhcmNpYSIsImlhdCI6MTc2MzMyMDI3MSwiZXhwIjoxNzYzNDA2NjcxfQ.pNrLuu4GSQP-c0eOuv1u9vaB2IoCbE4fEIV17IildAnFFzOSmXGizmlZeeAQEhq3nFJIiX8PHUPraeq7xBZBWQ
+

@@ -1,0 +1,21 @@
+### Registro de Usuario
+POST http://localhost:8081/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "maria_garcia",
+  "email": "maria.garcia@email.com",
+  "password": "miPassword123",
+  "firstName": "María",
+  "lastName": "García"
+}
+
+### Login de Usuario
+POST http://localhost:8081/api/auth/login
+Content-Type: application/json
+
+{
+  "usernameOrEmail": "maria_garcia",
+  "password": "miPassword123"
+}
+
